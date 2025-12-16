@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sales System APIs</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="container">
+    <h1>نظام المبيعات - Spring Boot Quiz</h1>
+    <p class="note">
+        🚀 تم تشغيل مشروع <code>sales-system</code> بنجاح!
+        يمكنك استخدام أدوات مثل Postman أو Insomnia لاختبار الواجهات البرمجية (APIs) أدناه.
+    </p>
+
+    <h2>واجهة H2 Console</h2>
+    <p>لمشاهدة قاعدة البيانات مباشرة (بيانات الاختبار): <a href="/h2-console" target="_blank">افتح H2 Console</a></p>
+    <p><strong>ملاحظة:</strong> استخدم البيانات التالية للاتصال (كما في <code>application.properties</code>):</p>
+    <p>JDBC URL: <code>jdbc:h2:mem:salesdb</code></p>
+    <p>User Name: <code>sa</code>, Password: <code>password</code></p>
+
+    <h2>واجهات المنتجات (Products Management) - <code>/api/products</code></h2>
+    <ul class="api-list">
+        <li><strong>1- Fetch:</strong> <code>GET /api/products</code></li>
+        <li><strong>2- Create:</strong> <code>POST /api/products</code> (Body: Product object)</li>
+        <li><strong>3- Update:</strong> <code>PUT /api/products/{id}</code> (Body: Product object)</li>
+    </ul>
+
+    <h2>واجهات العملاء (Clients Management) - <code>/api/clients</code></h2>
+    <ul class="api-list">
+        <li><strong>1- Fetch:</strong> <code>GET /api/clients</code></li>
+        <li><strong>2- Create:</strong> <code>POST /api/clients</code> (Body: Client object)</li>
+        <li><strong>3- Edit:</strong> <code>PUT /api/clients/{id}</code> (Body: Client object)</li>
+    </ul>
+
+    <h2>واجهات المبيعات (Sales Operations) - <code>/api/sales</code></h2>
+    <ul class="api-list">
+        <li><strong>1- Fetch:</strong> <code>GET /api/sales</code></li>
+        <li><strong>2- Create Sales with Transactions:</strong> <code>POST /api/sales</code> (Body: NewSaleRequest DTO)</li>
+        <li><strong>3- Edit Quantities/Prices:</strong> <code>PUT /api/sales/{id}/transactions</code> (Body: List of SaleTransactionDTO)</li>
+    </ul>
+
+</div>
+</body>
+</html>
